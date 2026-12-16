@@ -84,7 +84,7 @@ h3{font-size:20px;line-height:1.4}
 .header__actions{display:flex;align-items:center;gap:16px}
 .header__phone{font-weight:700;font-size:15px;color:var(--navy);direction:ltr}
 @media (max-width:1080px){.nav{display:none}}
-@media (max-width:640px){.brand__tag,.header__phone{display:none}.header__inner{height:68px}}
+@media (max-width:640px){.brand__tag,.header__phone,.header__actions{display:none}.header__inner{height:68px}}
 
 /* ---------- hero ---------- */
 .hero{padding-block:clamp(48px,7vw,96px) var(--section)}
