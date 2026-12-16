@@ -3,13 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>א.א עבודות צבע | צביעה, טיפול בעובש ותיקון קירות בפרדס חנה, כרכור ובנימינה</title>
+<title>צבעי בפרדס חנה, חדרה וקיסריה | טיפול בעובש ותיקון קירות | א.א עבודות צבע</title>
 <meta name="description" content="קירות מתקלפים, עובש שחוזר או דירה לפני כניסה? א.א עבודות צבע מטפלים בשורש הבעיה ולא רק צובעים מעל. מאז 2010. הצעת מחיר קבועה מראש, תשלום רק אחרי שאתם מאשרים.">
 <meta property="og:title" content="א.א עבודות צבע | נותנים לבית מראה חדש">
 <meta property="og:description" content="צביעה, טיפול בעובש ורטיבות ותיקון קירות בפרדס חנה, כרכור ובנימינה. תשלום רק אחרי שאתם מאשרים.">
 <meta property="og:locale" content="he_IL">
 <meta name="theme-color" content="#172C42">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23172C42'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='%23E9B65A' text-anchor='middle'%3EAA%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://aa-paint.vercel.app/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23172C42'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='%23E9B65A' text-anchor='middle'%3EAA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@300;400;500;700;800&display=swap" rel="stylesheet">
@@ -21,239 +22,12 @@
   "alternateName": "AA Paint",
   "slogan": "נותנים לבית מראה חדש",
   "foundingDate": "2010",
-  "areaServed": ["פרדס חנה","כרכור","בנימינה","חדרה","זכרון יעקב"],
+  "url": "https://aa-paint.vercel.app/",
+  "areaServed": ["פרדס חנה","כרכור","בנימינה","חדרה","קיסריה","זכרון יעקב"],
   "priceRange": "₪₪"
 }
 </script>
-<style>
-:root{
-  --navy:#172C42; --navy-2:#0F1F30; --navy-3:#21405F;
-  --gold:#E9B65A; --gold-2:#D49B37;
-  --cream:#F5F3EF; --paper:#FBFAF7; --ink:#1B2430; --muted:#5D6877; --line:#E4DFD6;
-  --radius:18px; --shadow:0 20px 50px -20px rgba(15,31,48,.35);
-  --serif:"Frank Ruhl Libre",Georgia,serif; --sans:"Heebo",system-ui,sans-serif;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img,svg{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1180px,92vw);margin-inline:auto}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--gold-2)}
-.eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
-h1,h2,h3{font-family:var(--serif);line-height:1.15;font-weight:700;color:var(--navy)}
-h2{font-size:clamp(30px,4.2vw,48px);margin:14px 0 18px}
-.lead{font-size:19px;color:var(--muted);max-width:640px}
-section{padding:clamp(72px,10vw,120px) 0}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--sans);font-weight:700;font-size:17px;border:0;cursor:pointer;border-radius:999px;padding:17px 30px;transition:transform .2s,box-shadow .2s,background .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn-gold{background:var(--gold);color:var(--navy-2);box-shadow:0 12px 30px -10px rgba(233,182,90,.8)}
-.btn-gold:hover{background:#F1C46F}
-.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.35)}
-.btn-ghost:hover{border-color:#fff}
-.btn-navy{background:var(--navy);color:#fff}
-.btn svg{width:22px;height:22px}
-
-/* header */
-header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s,padding .3s;padding:18px 0}
-header.scrolled{background:rgba(15,31,48,.94);backdrop-filter:blur(10px);box-shadow:0 6px 30px rgba(0,0,0,.2);padding:10px 0}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{display:flex;align-items:center;gap:12px;color:#fff}
-.logo-mark{width:46px;height:46px;border-radius:12px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-family:var(--serif);font-weight:900;font-size:20px}
-.logo b{display:block;font-family:var(--serif);font-size:21px;line-height:1}
-.logo small{font-size:12.5px;opacity:.7}
-.nav-links{display:flex;gap:28px;color:rgba(255,255,255,.82);font-size:15.5px;font-weight:500}
-.nav-links a:hover{color:var(--gold)}
-.nav .btn{padding:11px 22px;font-size:15px}
-@media(max-width:900px){.nav-links{display:none}}
-.nav .btn,.logo b{white-space:nowrap}
-@media(max-width:560px){.logo b{font-size:18px}.logo-mark{width:40px;height:40px;font-size:17px}.nav .btn{padding:10px 16px;font-size:14px}.hc2{display:none}.hc1{bottom:-18px;right:-4px}.hero-card{padding:12px 14px}}
-
-/* hero */
-.hero{position:relative;min-height:100svh;display:flex;align-items:center;background:var(--navy-2);color:#fff;padding:130px 0 80px;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:
-  radial-gradient(900px 500px at 85% 20%,rgba(233,182,90,.16),transparent 60%),
-  radial-gradient(700px 600px at 5% 100%,rgba(33,64,95,.9),transparent 70%)}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
-.hero h1{color:#fff;font-size:clamp(38px,5.6vw,68px);font-weight:900;letter-spacing:-.01em}
-.hero h1 em{font-style:normal;color:var(--gold);position:relative;white-space:nowrap}
-.hero h1 em::after{content:"";position:absolute;inset:auto 0 4px 0;height:10px;background:rgba(233,182,90,.22);z-index:-1;border-radius:4px}
-.hero p.sub{font-size:clamp(18px,1.6vw,21px);color:rgba(255,255,255,.78);margin:24px 0 34px;max-width:560px}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
-.trust-row{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:40px;font-size:15px;color:rgba(255,255,255,.85)}
-.trust-row span{display:flex;align-items:center;gap:8px}
-.trust-row svg{width:20px;height:20px;color:var(--gold);flex:none}
-.hero-visual{position:relative}
-.hero-card{position:absolute;background:#fff;color:var(--ink);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);font-size:14px;display:flex;gap:12px;align-items:center;animation:float 6s ease-in-out infinite}
-.hero-card b{display:block;font-size:15.5px;color:var(--navy)}
-.hero-card .ic{width:40px;height:40px;border-radius:10px;background:var(--cream);display:grid;place-items:center;color:var(--gold-2);flex:none}
-.hero-card .ic svg{width:22px;height:22px}
-.hc1{bottom:-22px;right:-24px}
-.hc2{bottom:70px;left:-30px;animation-delay:-3s}
-@keyframes float{50%{transform:translateY(-10px)}}
-@media(max-width:960px){.hero-grid{grid-template-columns:1fr}.hero-visual{max-width:520px;margin-inline:auto;width:100%}.hc2{left:-8px}.hc1{right:-8px}}
-
-/* before/after */
-.ba{position:relative;aspect-ratio:4/4.4;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);user-select:none;touch-action:pan-y;cursor:ew-resize;background:#ddd}
-.ba svg.layer{position:absolute;inset:0;width:100%;height:100%}
-.ba .after-wrap{position:absolute;inset:0;clip-path:inset(0 0 0 var(--pos,50%))}
-.ba .handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:3px;background:#fff;transform:translateX(-50%);box-shadow:0 0 20px rgba(0,0,0,.35)}
-.ba .knob{position:absolute;top:50%;left:50%;width:54px;height:54px;border-radius:50%;background:var(--gold);transform:translate(-50%,-50%);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35);color:var(--navy)}
-.ba .tag{position:absolute;top:18px;padding:7px 14px;border-radius:999px;font-size:13.5px;font-weight:700;background:rgba(15,31,48,.75);color:#fff;backdrop-filter:blur(6px)}
-.ba .tag.l{left:18px}.ba .tag.r{right:18px;background:var(--gold);color:var(--navy)}
-.ba-note{font-size:12.5px;opacity:.55;margin-top:10px;text-align:center}
-
-/* pains */
-.pains{background:var(--cream)}
-.section-head{max-width:720px;margin-bottom:56px}
-.pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.pain{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden}
-.pain:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:transparent}
-.pain .q{font-family:var(--serif);font-size:23px;font-weight:700;color:var(--navy);margin-bottom:10px;line-height:1.3}
-.pain p{color:var(--muted);font-size:16px}
-.pain .num{position:absolute;bottom:10px;left:18px;opacity:.9;font-family:var(--serif);font-size:54px;font-weight:900;color:var(--cream);line-height:1}
-@media(max-width:900px){.pain-grid{grid-template-columns:1fr}}
-
-/* root cause */
-.root{background:var(--navy);color:#fff;position:relative;overflow:hidden}
-.root h2{color:#fff}
-.root .lead{color:rgba(255,255,255,.72)}
-.root-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:50px}
-.col{border-radius:22px;padding:36px}
-.col h3{font-size:24px;margin-bottom:22px;display:flex;align-items:center;gap:12px}
-.col ul{list-style:none;display:grid;gap:16px}
-.col li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
-.col li svg{width:22px;height:22px;flex:none;margin-top:3px}
-.col.bad{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
-.col.bad h3{color:rgba(255,255,255,.85)}
-.col.bad li{color:rgba(255,255,255,.65)}
-.col.bad svg{color:#E57373}
-.col.good{background:linear-gradient(160deg,#fff, var(--cream));color:var(--ink)}
-.col.good h3{color:var(--navy)}
-.col.good svg{color:var(--gold-2)}
-.col .pill{font-size:12.5px;font-family:var(--sans);font-weight:700;padding:5px 12px;border-radius:999px;background:var(--gold);color:var(--navy)}
-@media(max-width:900px){.root-grid{grid-template-columns:1fr}}
-
-/* promises */
-.promise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.promise{padding:32px 28px;border-radius:var(--radius);background:#fff;border:1px solid var(--line)}
-.promise.hero-p{grid-column:span 3;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;background:var(--navy);color:#fff;border:0;padding:38px 42px}
-.promise.hero-p h3{color:#fff;font-size:clamp(24px,3vw,32px)}
-.promise.hero-p p{color:rgba(255,255,255,.75)}
-.p-icon{width:58px;height:58px;border-radius:16px;background:var(--cream);display:grid;place-items:center;color:var(--gold-2);margin-bottom:18px}
-.hero-p .p-icon{width:76px;height:76px;background:var(--gold);color:var(--navy);margin:0}
-.p-icon svg{width:30px;height:30px}
-.hero-p .p-icon svg{width:40px;height:40px}
-.promise h3{font-size:22px;margin-bottom:8px}
-.promise p{color:var(--muted);font-size:16px}
-@media(max-width:900px){.promise-grid{grid-template-columns:1fr}.promise.hero-p{grid-column:auto;grid-template-columns:1fr;text-align:right}}
-
-/* services */
-.services{background:var(--cream)}
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.svc{background:#fff;border-radius:var(--radius);padding:28px;border:1px solid var(--line);display:flex;flex-direction:column;gap:10px;transition:.25s}
-.svc:hover{border-color:var(--gold);transform:translateY(-3px)}
-.svc .badge{align-self:flex-start;font-size:12.5px;font-weight:700;padding:4px 11px;border-radius:999px;background:var(--navy);color:var(--gold)}
-.svc h3{font-size:21px}
-.svc p{color:var(--muted);font-size:15.5px;flex:1}
-.svc a{font-weight:700;color:var(--navy);font-size:15px;display:inline-flex;gap:6px;align-items:center}
-.svc a:hover{color:var(--gold-2)}
-@media(max-width:900px){.svc-grid{grid-template-columns:1fr}}
-
-/* process */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s;position:relative}
-.step{position:relative;padding-top:74px}
-.step::before{counter-increment:s;content:counter(s);position:absolute;top:0;right:0;width:56px;height:56px;border-radius:50%;background:var(--navy);color:var(--gold);font-family:var(--serif);font-weight:900;font-size:24px;display:grid;place-items:center}
-.step:not(:last-child)::after{content:"";position:absolute;top:28px;right:70px;left:-8px;height:2px;background:repeating-linear-gradient(to left,var(--gold) 0 8px,transparent 8px 16px)}
-.step h3{font-size:21px;margin-bottom:8px}
-.step p{color:var(--muted);font-size:15.5px}
-@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}.step::after{display:none}}
-@media(max-width:560px){.steps{grid-template-columns:1fr}}
-
-/* proof */
-.proof{background:var(--navy-2);color:#fff}
-.proof h2{color:#fff}
-.proof .lead{color:rgba(255,255,255,.7)}
-.proof-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
-.stat{border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:22px}
-.stat b{display:block;font-family:var(--serif);font-size:40px;color:var(--gold);line-height:1.1}
-.stat span{font-size:15px;color:rgba(255,255,255,.72)}
-.reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:56px}
-.review{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:26px}
-.review .stars{color:var(--gold);letter-spacing:3px;margin-bottom:10px}
-.review p{color:rgba(255,255,255,.85)}
-.review cite{display:block;margin-top:14px;font-style:normal;font-weight:700;color:#fff;font-size:15px}
-.review cite small{font-weight:400;opacity:.6}
-@media(max-width:900px){.proof-grid,.reviews{grid-template-columns:1fr}}
-
-/* area */
-.area-box{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(28px,5vw,56px)}
-.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.town{padding:10px 18px;border-radius:999px;background:var(--cream);font-weight:700;color:var(--navy);font-size:15.5px}
-.town.main{background:var(--navy);color:#fff}
-.town.main::before{content:"● ";color:var(--gold)}
-.map-svg{width:100%;height:auto;direction:ltr}
-@media(max-width:900px){.area-box{grid-template-columns:1fr}}
-
-/* faq */
-.faq-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
-details{border-bottom:1px solid var(--line);padding:22px 0}
-summary{list-style:none;cursor:pointer;font-family:var(--serif);font-size:21px;font-weight:700;color:var(--navy);display:flex;justify-content:space-between;gap:20px;align-items:center}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-family:var(--sans);font-size:28px;font-weight:300;color:var(--gold-2);transition:transform .25s;flex:none}
-details[open] summary::after{transform:rotate(45deg)}
-details p{color:var(--muted);margin-top:12px;max-width:640px}
-@media(max-width:900px){.faq-wrap{grid-template-columns:1fr;gap:20px}}
-
-/* final cta / form */
-.final{background:var(--navy);color:#fff;position:relative;overflow:hidden}
-.final::before{content:"";position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(233,182,90,.18),transparent 65%);top:-250px;left:-200px}
-.final-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.final h2{color:#fff}
-.final .lead{color:rgba(255,255,255,.75)}
-.checks{list-style:none;display:grid;gap:12px;margin-top:26px}
-.checks li{display:flex;gap:10px;align-items:center}
-.checks svg{width:22px;height:22px;color:var(--gold);flex:none}
-form.quote{background:#fff;color:var(--ink);border-radius:24px;padding:34px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
-form.quote h3{font-size:25px;margin-bottom:6px}
-form.quote .hint{color:var(--muted);font-size:15px;margin-bottom:22px}
-.field{margin-bottom:14px}
-.field label{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px;color:var(--navy)}
-.field input,.field select{width:100%;font:inherit;font-size:16px;padding:14px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);transition:border-color .2s}
-.field input:focus,.field select:focus{outline:none;border-color:var(--gold)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips label{cursor:pointer}
-.chips input{position:absolute;opacity:0;pointer-events:none}
-.chips span{display:inline-block;padding:9px 15px;border-radius:999px;border:1.5px solid var(--line);font-size:14.5px;font-weight:500;transition:.2s}
-.chips input:checked+span{background:var(--navy);border-color:var(--navy);color:#fff}
-.chips input:focus-visible+span{outline:2px solid var(--gold)}
-form.quote .btn{width:100%;margin-top:10px}
-.form-foot{font-size:13.5px;color:var(--muted);text-align:center;margin-top:12px}
-@media(max-width:900px){.final-grid{grid-template-columns:1fr}}
-
-footer{background:var(--navy-2);color:rgba(255,255,255,.6);padding:40px 0 110px;font-size:14.5px}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
-
-/* sticky mobile bar */
-.mbar{position:fixed;inset:auto 0 0 0;z-index:60;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(15,31,48,.96);backdrop-filter:blur(8px);transform:translateY(110%);transition:transform .35s}
-.mbar.show{transform:none}
-.mbar .btn{flex:1;padding:14px 10px;font-size:16px}
-@media(max-width:760px){.mbar{display:flex}footer{padding-bottom:120px}}
-
-.wa-float{position:fixed;left:22px;bottom:22px;z-index:55;width:62px;height:62px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px rgba(37,211,102,.45);color:#fff;transition:transform .2s}
-.wa-float:hover{transform:scale(1.07)}
-.wa-float svg{width:34px;height:34px}
-@media(max-width:760px){.wa-float{display:none}}
-
-/* reveal */
-.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
-.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero-card{animation:none}html{scroll-behavior:auto}}
-[hidden]{display:none!important}
-</style>
+<link rel="stylesheet" href="/styles.css">
 </head>
 <body>
 
@@ -283,7 +57,7 @@ footer{background:var(--navy-2);color:rgba(255,255,255,.6);padding:40px 0 110px;
       <a href="#why">למה זה חוזר?</a>
       <a href="#services">שירותים</a>
       <a href="#process">איך זה עובד</a>
-      <a href="#area">אזור שירות</a>
+      <a href="/pardes-hanna">פרדס חנה</a><a href="/hadera">חדרה</a><a href="/caesarea">קיסריה</a>
       <a href="#faq">שאלות</a>
     </nav>
     <a class="btn btn-gold js-wa" href="#quote" data-src="header"><svg><use href="#i-wa"/></svg>הצעת מחיר</a>
@@ -295,7 +69,7 @@ footer{background:var(--navy-2);color:rgba(255,255,255,.6);padding:40px 0 110px;
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">פרדס חנה · כרכור · בנימינה · מאז 2010</span>
+      <span class="eyebrow">פרדס חנה · חדרה · קיסריה · מאז 2010</span>
       <h1 style="margin-top:18px">הקיר מתקלף שוב?<br>העובש <em>חזר</em>?<br>מטפלים בשורש, לא רק צובעים מעל.</h1>
       <p class="sub">צביעה, תיקון קירות וטיפול בעובש ורטיבות לבתים ולדירות. מחיר סגור מראש, עבודה נקייה בזמן שאתם בבית, ואתם משלמים רק אחרי שאישרתם שהכול מושלם.</p>
       <div class="hero-ctas">
@@ -532,10 +306,10 @@ footer{background:var(--navy-2);color:rgba(255,255,255,.6);padding:40px 0 110px;
         <h2>קרובים אליכם, ולכן זמינים</h2>
         <p class="lead">אנחנו מתמקדים ביישובים שלנו כדי להגיע מהר, לעמוד בזמנים ולחזור כשצריך.</p>
         <div class="towns">
-          <span class="town main">פרדס חנה</span><span class="town main">כרכור</span><span class="town main">בנימינה</span>
-          <span class="town">חדרה</span><span class="town">זכרון יעקב</span>
+          <a class="town main" href="/pardes-hanna">צבעי בפרדס חנה</a><a class="town main" href="/hadera">צבעי בחדרה</a><a class="town main" href="/caesarea">צבעי בקיסריה</a>
+          <span class="town">כרכור</span><span class="town">בנימינה</span><span class="town">זכרון יעקב</span>
         </div>
-        <p style="margin-top:18px;color:var(--muted);font-size:15px">גרים ביישוב סמוך? שלחו הודעה ונבדוק.</p>
+        <p style="margin-top:18px;color:var(--muted);font-size:15px">גרים ביישוב סמוך? שלחו הודעה ונבדוק. גם אור עקיבא וגבעת עדה.</p>
       </div>
       <svg class="map-svg" viewBox="0 0 400 320" aria-hidden="true">
         <rect width="400" height="320" rx="22" fill="#F5F3EF"/>
@@ -548,7 +322,7 @@ footer{background:var(--navy-2);color:rgba(255,255,255,.6);padding:40px 0 110px;
           <circle cx="205" cy="120" r="9" fill="#172C42"/><text x="192" y="125" text-anchor="end">בנימינה</text>
           <circle cx="240" cy="160" r="11" fill="#E9B65A" stroke="#172C42" stroke-width="3"/><text x="258" y="165" text-anchor="start">פרדס חנה</text>
           <circle cx="262" cy="195" r="9" fill="#172C42"/><text x="278" y="200">כרכור</text>
-          <circle cx="200" cy="250" r="6" fill="#21405F"/><text x="188" y="255" text-anchor="end">חדרה</text>
+          <circle cx="215" cy="258" r="9" fill="#172C42"/><text x="232" y="263">חדרה</text><circle cx="115" cy="205" r="9" fill="#172C42"/><text x="130" y="210">קיסריה</text>
         </g>
       </svg>
     </div>
@@ -596,7 +370,7 @@ footer{background:var(--navy-2);color:rgba(255,255,255,.6);padding:40px 0 110px;
       <div class="field"><label for="fTown">יישוב</label>
         <select id="fTown" name="town" required>
           <option value="">בחרו יישוב</option>
-          <option>פרדס חנה</option><option>כרכור</option><option>בנימינה</option><option>חדרה</option><option>זכרון יעקב</option><option>אחר</option>
+          <option>פרדס חנה</option><option>כרכור</option><option>בנימינה</option><option>חדרה</option><option>קיסריה</option><option>זכרון יעקב</option><option>אחר</option>
         </select></div>
       <div class="field"><label>מה צריך?</label>
         <div class="chips" id="svcChips">
@@ -617,8 +391,9 @@ footer{background:var(--navy-2);color:rgba(255,255,255,.6);padding:40px 0 110px;
 <footer>
   <div class="wrap foot">
     <a href="#" class="logo"><span class="logo-mark">א.א</span><span><b>א.א עבודות צבע</b><small>נותנים לבית מראה חדש</small></span></a>
-    <div>צביעה, תיקון קירות וטיפול בעובש · פרדס חנה, כרכור, בנימינה, חדרה וזכרון יעקב</div>
+    <div>צביעה, תיקון קירות וטיפול בעובש · פרדס חנה, כרכור, בנימינה, חדרה, קיסריה וזכרון יעקב</div>
     <div>© <span id="yr"></span> א.א עבודות צבע</div>
+    <nav class="foot-links" aria-label="אזורי שירות"><a href="/pardes-hanna">צבעי בפרדס חנה</a><a href="/hadera">צבעי בחדרה</a><a href="/caesarea">צבעי בקיסריה</a><a href="/pardes-hanna#services">טיפול בעובש בפרדס חנה</a><a href="/hadera#services">טיפול בעובש בחדרה</a><a href="/caesarea#services">טיפול בעובש בקיסריה</a></nav>
   </div>
 </footer>
 
