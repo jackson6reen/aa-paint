@@ -241,3 +241,17 @@ h3{font-size:20px;line-height:1.4}
 }
 
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+
+/* ---------- situations (hero) ---------- */
+.hero__situations{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+.hero__situations span{font-size:14px;font-weight:600;color:var(--muted);margin-inline-end:4px}
+.pill{display:inline-flex;align-items:center;height:40px;padding-inline:16px;border-radius:999px;background:var(--sand);color:var(--lilac-ink);font-size:15px;font-weight:600;transition:background-color .15s ease,color .15s ease}
+.pill:hover{background:var(--lilac);color:#2A2150}
+
+/* ---------- scenario cards ---------- */
+.scenario{display:flex;flex-direction:column}
+.scenario p{flex:1}
+.scenario__cta{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-size:15px;font-weight:700;color:var(--blue)}
+.scenario__cta svg{width:18px;height:18px}
+.scenario__cta:hover{color:var(--lilac-ink)}
+.scenario h3{font-size:22px}
