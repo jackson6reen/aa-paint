@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>א.א עבודות צבע | צביעה, טיפול בעובש ותיקון קירות בפרדס חנה, כרכור ובנימינה</title>
+<meta name="description" content="קירות מתקלפים, עובש שחוזר או דירה לפני כניסה? א.א עבודות צבע מטפלים בשורש הבעיה ולא רק צובעים מעל. מאז 2010. הצעת מחיר קבועה מראש, תשלום רק אחרי שאתם מאשרים.">
+<meta property="og:title" content="א.א עבודות צבע | נותנים לבית מראה חדש">
+<meta property="og:description" content="צביעה, טיפול בעובש ורטיבות ותיקון קירות בפרדס חנה, כרכור ובנימינה. תשלום רק אחרי שאתם מאשרים.">
+<meta property="og:locale" content="he_IL">
+<meta name="theme-color" content="#172C42">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23172C42'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='%23E9B65A' text-anchor='middle'%3EAA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HousePainter",
+  "name": "א.א עבודות צבע",
+  "alternateName": "AA Paint",
+  "slogan": "נותנים לבית מראה חדש",
+  "foundingDate": "2010",
+  "areaServed": ["פרדס חנה","כרכור","בנימינה","חדרה","זכרון יעקב"],
+  "priceRange": "₪₪"
+}
+</script>
+<style>
+:root{
+  --navy:#172C42; --navy-2:#0F1F30; --navy-3:#21405F;
+  --gold:#E9B65A; --gold-2:#D49B37;
+  --cream:#F5F3EF; --paper:#FBFAF7; --ink:#1B2430; --muted:#5D6877; --line:#E4DFD6;
+  --radius:18px; --shadow:0 20px 50px -20px rgba(15,31,48,.35);
+  --serif:"Frank Ruhl Libre",Georgia,serif; --sans:"Heebo",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:700;letter-spacing:.04em;color:var(--gold-2)}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;font-weight:700;color:var(--navy)}
+h2{font-size:clamp(30px,4.2vw,48px);margin:14px 0 18px}
+.lead{font-size:19px;color:var(--muted);max-width:640px}
+section{padding:clamp(72px,10vw,120px) 0}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--sans);font-weight:700;font-size:17px;border:0;cursor:pointer;border-radius:999px;padding:17px 30px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--navy-2);box-shadow:0 12px 30px -10px rgba(233,182,90,.8)}
+.btn-gold:hover{background:#F1C46F}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{border-color:#fff}
+.btn-navy{background:var(--navy);color:#fff}
+.btn svg{width:22px;height:22px}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s,padding .3s;padding:18px 0}
+header.scrolled{background:rgba(15,31,48,.94);backdrop-filter:blur(10px);box-shadow:0 6px 30px rgba(0,0,0,.2);padding:10px 0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo-mark{width:46px;height:46px;border-radius:12px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-family:var(--serif);font-weight:900;font-size:20px}
+.logo b{display:block;font-family:var(--serif);font-size:21px;line-height:1}
+.logo small{font-size:12.5px;opacity:.7}
+.nav-links{display:flex;gap:28px;color:rgba(255,255,255,.82);font-size:15.5px;font-weight:500}
+.nav-links a:hover{color:var(--gold)}
+.nav .btn{padding:11px 22px;font-size:15px}
+@media(max-width:900px){.nav-links{display:none}}
+.nav .btn,.logo b{white-space:nowrap}
+@media(max-width:560px){.logo b{font-size:18px}.logo-mark{width:40px;height:40px;font-size:17px}.nav .btn{padding:10px 16px;font-size:14px}.hc2{display:none}.hc1{bottom:-18px;right:-4px}.hero-card{padding:12px 14px}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;background:var(--navy-2);color:#fff;padding:130px 0 80px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(900px 500px at 85% 20%,rgba(233,182,90,.16),transparent 60%),
+  radial-gradient(700px 600px at 5% 100%,rgba(33,64,95,.9),transparent 70%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(38px,5.6vw,68px);font-weight:900;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--gold);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;inset:auto 0 4px 0;height:10px;background:rgba(233,182,90,.22);z-index:-1;border-radius:4px}
+.hero p.sub{font-size:clamp(18px,1.6vw,21px);color:rgba(255,255,255,.78);margin:24px 0 34px;max-width:560px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+.trust-row{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:40px;font-size:15px;color:rgba(255,255,255,.85)}
+.trust-row span{display:flex;align-items:center;gap:8px}
+.trust-row svg{width:20px;height:20px;color:var(--gold);flex:none}
+.hero-visual{position:relative}
+.hero-card{position:absolute;background:#fff;color:var(--ink);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);font-size:14px;display:flex;gap:12px;align-items:center;animation:float 6s ease-in-out infinite}
+.hero-card b{display:block;font-size:15.5px;color:var(--navy)}
+.hero-card .ic{width:40px;height:40px;border-radius:10px;background:var(--cream);display:grid;place-items:center;color:var(--gold-2);flex:none}
+.hero-card .ic svg{width:22px;height:22px}
+.hc1{bottom:-22px;right:-24px}
+.hc2{bottom:70px;left:-30px;animation-delay:-3s}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr}.hero-visual{max-width:520px;margin-inline:auto;width:100%}.hc2{left:-8px}.hc1{right:-8px}}
+
+/* before/after */
+.ba{position:relative;aspect-ratio:4/4.4;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);user-select:none;touch-action:pan-y;cursor:ew-resize;background:#ddd}
+.ba svg.layer{position:absolute;inset:0;width:100%;height:100%}
+.ba .after-wrap{position:absolute;inset:0;clip-path:inset(0 0 0 var(--pos,50%))}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:3px;background:#fff;transform:translateX(-50%);box-shadow:0 0 20px rgba(0,0,0,.35)}
+.ba .knob{position:absolute;top:50%;left:50%;width:54px;height:54px;border-radius:50%;background:var(--gold);transform:translate(-50%,-50%);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35);color:var(--navy)}
+.ba .tag{position:absolute;top:18px;padding:7px 14px;border-radius:999px;font-size:13.5px;font-weight:700;background:rgba(15,31,48,.75);color:#fff;backdrop-filter:blur(6px)}
+.ba .tag.l{left:18px}.ba .tag.r{right:18px;background:var(--gold);color:var(--navy)}
+.ba-note{font-size:12.5px;opacity:.55;margin-top:10px;text-align:center}
+
+/* pains */
+.pains{background:var(--cream)}
+.section-head{max-width:720px;margin-bottom:56px}
+.pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pain{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden}
+.pain:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:transparent}
+.pain .q{font-family:var(--serif);font-size:23px;font-weight:700;color:var(--navy);margin-bottom:10px;line-height:1.3}
+.pain p{color:var(--muted);font-size:16px}
+.pain .num{position:absolute;bottom:10px;left:18px;opacity:.9;font-family:var(--serif);font-size:54px;font-weight:900;color:var(--cream);line-height:1}
+@media(max-width:900px){.pain-grid{grid-template-columns:1fr}}
+
+/* root cause */
+.root{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.root h2{color:#fff}
+.root .lead{color:rgba(255,255,255,.72)}
+.root-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:50px}
+.col{border-radius:22px;padding:36px}
+.col h3{font-size:24px;margin-bottom:22px;display:flex;align-items:center;gap:12px}
+.col ul{list-style:none;display:grid;gap:16px}
+.col li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.col li svg{width:22px;height:22px;flex:none;margin-top:3px}
+.col.bad{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
+.col.bad h3{color:rgba(255,255,255,.85)}
+.col.bad li{color:rgba(255,255,255,.65)}
+.col.bad svg{color:#E57373}
+.col.good{background:linear-gradient(160deg,#fff, var(--cream));color:var(--ink)}
+.col.good h3{color:var(--navy)}
+.col.good svg{color:var(--gold-2)}
+.col .pill{font-size:12.5px;font-family:var(--sans);font-weight:700;padding:5px 12px;border-radius:999px;background:var(--gold);color:var(--navy)}
+@media(max-width:900px){.root-grid{grid-template-columns:1fr}}
+
+/* promises */
+.promise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.promise{padding:32px 28px;border-radius:var(--radius);background:#fff;border:1px solid var(--line)}
+.promise.hero-p{grid-column:span 3;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;background:var(--navy);color:#fff;border:0;padding:38px 42px}
+.promise.hero-p h3{color:#fff;font-size:clamp(24px,3vw,32px)}
+.promise.hero-p p{color:rgba(255,255,255,.75)}
+.p-icon{width:58px;height:58px;border-radius:16px;background:var(--cream);display:grid;place-items:center;color:var(--gold-2);margin-bottom:18px}
+.hero-p .p-icon{width:76px;height:76px;background:var(--gold);color:var(--navy);margin:0}
+.p-icon svg{width:30px;height:30px}
+.hero-p .p-icon svg{width:40px;height:40px}
+.promise h3{font-size:22px;margin-bottom:8px}
+.promise p{color:var(--muted);font-size:16px}
+@media(max-width:900px){.promise-grid{grid-template-columns:1fr}.promise.hero-p{grid-column:auto;grid-template-columns:1fr;text-align:right}}
+
+/* services */
+.services{background:var(--cream)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:#fff;border-radius:var(--radius);padding:28px;border:1px solid var(--line);display:flex;flex-direction:column;gap:10px;transition:.25s}
+.svc:hover{border-color:var(--gold);transform:translateY(-3px)}
+.svc .badge{align-self:flex-start;font-size:12.5px;font-weight:700;padding:4px 11px;border-radius:999px;background:var(--navy);color:var(--gold)}
+.svc h3{font-size:21px}
+.svc p{color:var(--muted);font-size:15.5px;flex:1}
+.svc a{font-weight:700;color:var(--navy);font-size:15px;display:inline-flex;gap:6px;align-items:center}
+.svc a:hover{color:var(--gold-2)}
+@media(max-width:900px){.svc-grid{grid-template-columns:1fr}}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s;position:relative}
+.step{position:relative;padding-top:74px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:0;right:0;width:56px;height:56px;border-radius:50%;background:var(--navy);color:var(--gold);font-family:var(--serif);font-weight:900;font-size:24px;display:grid;place-items:center}
+.step:not(:last-child)::after{content:"";position:absolute;top:28px;right:70px;left:-8px;height:2px;background:repeating-linear-gradient(to left,var(--gold) 0 8px,transparent 8px 16px)}
+.step h3{font-size:21px;margin-bottom:8px}
+.step p{color:var(--muted);font-size:15.5px}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}.step::after{display:none}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* proof */
+.proof{background:var(--navy-2);color:#fff}
+.proof h2{color:#fff}
+.proof .lead{color:rgba(255,255,255,.7)}
+.proof-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+.stat{border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:22px}
+.stat b{display:block;font-family:var(--serif);font-size:40px;color:var(--gold);line-height:1.1}
+.stat span{font-size:15px;color:rgba(255,255,255,.72)}
+.reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:56px}
+.review{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:26px}
+.review .stars{color:var(--gold);letter-spacing:3px;margin-bottom:10px}
+.review p{color:rgba(255,255,255,.85)}
+.review cite{display:block;margin-top:14px;font-style:normal;font-weight:700;color:#fff;font-size:15px}
+.review cite small{font-weight:400;opacity:.6}
+@media(max-width:900px){.proof-grid,.reviews{grid-template-columns:1fr}}
+
+/* area */
+.area-box{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(28px,5vw,56px)}
+.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.town{padding:10px 18px;border-radius:999px;background:var(--cream);font-weight:700;color:var(--navy);font-size:15.5px}
+.town.main{background:var(--navy);color:#fff}
+.town.main::before{content:"● ";color:var(--gold)}
+.map-svg{width:100%;height:auto;direction:ltr}
+@media(max-width:900px){.area-box{grid-template-columns:1fr}}
+
+/* faq */
+.faq-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+summary{list-style:none;cursor:pointer;font-family:var(--serif);font-size:21px;font-weight:700;color:var(--navy);display:flex;justify-content:space-between;gap:20px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--sans);font-size:28px;font-weight:300;color:var(--gold-2);transition:transform .25s;flex:none}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:12px;max-width:640px}
+@media(max-width:900px){.faq-wrap{grid-template-columns:1fr;gap:20px}}
+
+/* final cta / form */
+.final{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(233,182,90,.18),transparent 65%);top:-250px;left:-200px}
+.final-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.final h2{color:#fff}
+.final .lead{color:rgba(255,255,255,.75)}
+.checks{list-style:none;display:grid;gap:12px;margin-top:26px}
+.checks li{display:flex;gap:10px;align-items:center}
+.checks svg{width:22px;height:22px;color:var(--gold);flex:none}
+form.quote{background:#fff;color:var(--ink);border-radius:24px;padding:34px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+form.quote h3{font-size:25px;margin-bottom:6px}
+form.quote .hint{color:var(--muted);font-size:15px;margin-bottom:22px}
+.field{margin-bottom:14px}
+.field label{display:block;font-weight:700;font-size:14.5px;margin-bottom:6px;color:var(--navy)}
+.field input,.field select{width:100%;font:inherit;font-size:16px;padding:14px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);transition:border-color .2s}
+.field input:focus,.field select:focus{outline:none;border-color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;padding:9px 15px;border-radius:999px;border:1.5px solid var(--line);font-size:14.5px;font-weight:500;transition:.2s}
+.chips input:checked+span{background:var(--navy);border-color:var(--navy);color:#fff}
+.chips input:focus-visible+span{outline:2px solid var(--gold)}
+form.quote .btn{width:100%;margin-top:10px}
+.form-foot{font-size:13.5px;color:var(--muted);text-align:center;margin-top:12px}
+@media(max-width:900px){.final-grid{grid-template-columns:1fr}}
+
+footer{background:var(--navy-2);color:rgba(255,255,255,.6);padding:40px 0 110px;font-size:14.5px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+
+/* sticky mobile bar */
+.mbar{position:fixed;inset:auto 0 0 0;z-index:60;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(15,31,48,.96);backdrop-filter:blur(8px);transform:translateY(110%);transition:transform .35s}
+.mbar.show{transform:none}
+.mbar .btn{flex:1;padding:14px 10px;font-size:16px}
+@media(max-width:760px){.mbar{display:flex}footer{padding-bottom:120px}}
+
+.wa-float{position:fixed;left:22px;bottom:22px;z-index:55;width:62px;height:62px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px rgba(37,211,102,.45);color:#fff;transition:transform .2s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:34px;height:34px}
+@media(max-width:760px){.wa-float{display:none}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero-card{animation:none}html{scroll-behavior:auto}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<!-- ==== אייקונים ==== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="14" rx="3"/><path d="M2 10h20M16 15h2"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18 6-6-6-6M9 6l-6 6 6 6"/></symbol>
+</svg>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#" class="logo" aria-label="א.א עבודות צבע">
+      <span class="logo-mark">א.א</span>
+      <span><b>א.א עבודות צבע</b><small>נותנים לבית מראה חדש</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#why">למה זה חוזר?</a>
+      <a href="#services">שירותים</a>
+      <a href="#process">איך זה עובד</a>
+      <a href="#area">אזור שירות</a>
+      <a href="#faq">שאלות</a>
+    </nav>
+    <a class="btn btn-gold js-wa" href="#quote" data-src="header"><svg><use href="#i-wa"/></svg>הצעת מחיר</a>
+  </div>
+</header>
+
+<main>
+<!-- ==== HERO ==== -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">פרדס חנה · כרכור · בנימינה · מאז 2010</span>
+      <h1 style="margin-top:18px">הקיר מתקלף שוב?<br>העובש <em>חזר</em>?<br>מטפלים בשורש, לא רק צובעים מעל.</h1>
+      <p class="sub">צביעה, תיקון קירות וטיפול בעובש ורטיבות לבתים ולדירות. מחיר סגור מראש, עבודה נקייה בזמן שאתם בבית, ואתם משלמים רק אחרי שאישרתם שהכול מושלם.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="#quote"><svg><use href="#i-wa"/></svg>שלחו תמונה וקבלו הצעת מחיר</a>
+        <a class="btn btn-ghost js-call" href="#" hidden><svg><use href="#i-phone"/></svg>חייגו עכשיו</a>
+      </div>
+      <div class="trust-row">
+        <span><svg><use href="#i-wallet"/></svg>תשלום רק אחרי אישור</span>
+        <span><svg><use href="#i-file"/></svg>מחיר קבוע, בלי הפתעות</span>
+        <span><svg><use href="#i-shield"/></svg>אחריות מלאה</span>
+      </div>
+    </div>
+
+    <div class="hero-visual rv">
+      <div class="ba" id="ba" style="--pos:50%" role="slider" aria-label="השוואת לפני ואחרי" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+        <!-- BEFORE: קיר עם עובש וקילופים -->
+        <svg class="layer" viewBox="0 0 400 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <filter id="grime"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="4"/><feColorMatrix values="0 0 0 0 .35  0 0 0 0 .33  0 0 0 0 .27  0 0 0 .55 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+            <filter id="mold"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="4" seed="9"/><feColorMatrix values="0 0 0 0 .16  0 0 0 0 .17  0 0 0 0 .12  0 0 0 -2.6 1.45"/></filter>
+            <filter id="mold2"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="2"/><feColorMatrix values="0 0 0 0 .12 0 0 0 0 .13 0 0 0 0 .09 0 0 0 -3 1.9"/></filter>
+            <linearGradient id="damp" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8a7a55" stop-opacity=".55"/><stop offset=".35" stop-color="#a8966a" stop-opacity=".25"/><stop offset=".5" stop-color="#a8966a" stop-opacity="0"/></linearGradient>
+            <clipPath id="ceilClip"><rect x="0" y="0" width="400" height="140"/></clipPath>
+          </defs>
+          <rect width="400" height="440" fill="#d9d3c4"/>
+          <rect width="400" height="440" fill="#d9d3c4" filter="url(#grime)"/>
+          <rect width="400" height="440" fill="url(#damp)"/>
+          <g clip-path="url(#ceilClip)"><rect x="-40" y="-60" width="300" height="230" filter="url(#mold)"/></g>
+          <ellipse cx="80" cy="40" rx="120" ry="70" fill="#2b2c21" opacity=".18"/>
+          <rect x="250" y="330" width="160" height="110" filter="url(#mold2)" opacity=".8"/>
+          <!-- קילופים -->
+          <path d="M210 150c25-8 52 4 58 22 5 16-8 30-30 28-14 22-46 18-50-4-20-6-18-38 22-46z" fill="#c3bcab" stroke="#a89f8a" stroke-width="2"/>
+          <path d="M214 160c18-4 36 6 38 18 2 10-8 18-22 15" fill="none" stroke="#8d846f" stroke-width="1.5"/>
+          <path d="M120 250c12-14 40-10 44 8 3 14-10 26-28 22-16-4-24-18-16-30z" fill="#c9c2b1" stroke="#a89f8a" stroke-width="2"/>
+          <!-- סדק -->
+          <path d="M330 60l-12 40 8 22-16 46 6 30-14 40" fill="none" stroke="#6e6656" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M318 100l-22 14M310 168l20 10" fill="none" stroke="#6e6656" stroke-width="1.4"/>
+          <!-- פנל -->
+          <rect y="405" width="400" height="35" fill="#cfc8b8"/><rect y="405" width="400" height="3" fill="#bdb5a2"/>
+        </svg>
+        <!-- AFTER: קיר נקי -->
+        <div class="after-wrap">
+          <svg class="layer" viewBox="0 0 400 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="light" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf8"/><stop offset="1" stop-color="#ece6da"/></linearGradient>
+              <radialGradient id="glow" cx=".8" cy=".15" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="400" height="440" fill="url(#light)"/>
+            <rect width="400" height="440" fill="url(#glow)"/>
+            <rect x="0" y="0" width="400" height="10" fill="#fff"/>
+            <rect y="405" width="400" height="35" fill="#fff"/><rect y="405" width="400" height="3" fill="#e2dccf"/>
+            <!-- תמונה ומדף לתחושת בית -->
+            <rect x="60" y="120" width="120" height="150" rx="3" fill="#172C42"/>
+            <rect x="70" y="130" width="100" height="130" fill="#E9B65A" opacity=".9"/>
+            <circle cx="120" cy="180" r="26" fill="#F5F3EF" opacity=".85"/>
+            <path d="M70 260l40-46 28 30 18-18 14 34z" fill="#172C42" opacity=".8"/>
+            <rect x="250" y="250" width="110" height="6" rx="3" fill="#c9b89a"/>
+            <rect x="262" y="214" width="16" height="36" rx="3" fill="#172C42"/>
+            <circle cx="320" cy="232" r="18" fill="#7d9a6a"/><rect x="312" y="236" width="16" height="14" rx="2" fill="#E9B65A"/>
+          </svg>
+        </div>
+        <span class="tag l">לפני</span><span class="tag r">אחרי</span>
+        <div class="handle"><div class="knob"><svg width="24" height="24"><use href="#i-swap"/></svg></div></div>
+      </div>
+      <p class="ba-note">המחשה · גררו כדי להשוות</p>
+      <div class="hero-card hc1"><span class="ic"><svg><use href="#i-clock"/></svg></span><span><b>1–3 ימי עבודה</b>לרוב החדרים והדירות</span></div>
+      <div class="hero-card hc2"><span class="ic"><svg><use href="#i-home"/></svg></span><span><b>נשארים בבית</b>עובדים נקי סביב השגרה שלכם</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==== PAINS ==== -->
+<section class="pains">
+  <div class="wrap">
+    <div class="section-head rv">
+      <span class="eyebrow">נשמע מוכר?</span>
+      <h2>אתם לא מחפשים צבעי.<br>אתם רוצים שזה ייגמר הפעם.</h2>
+      <p class="lead">רוב הפניות שאנחנו מקבלים מגיעות מאנשים שכבר צבעו פעם אחת, או שאין להם זמן לסבב נוסף של בעלי מקצוע. זה מה שאנחנו שומעים הכי הרבה:</p>
+    </div>
+    <div class="pain-grid">
+      <div class="pain rv"><span class="num">01</span><div class="q">"צבענו לפני שנה, והעובש חזר"</div><p>כתמים שחורים בתקרה של המקלחת או בפינה של חדר הילדים, שמופיעים שוב אחרי כל חורף.</p></div>
+      <div class="pain rv"><span class="num">02</span><div class="q">"הצבע באמבטיה מתקלף כמו נייר"</div><p>בועות, קילופים וטיח שמתפורר ליד המקלחת, ובכל פעם שמגרדים זה רק מתרחב.</p></div>
+      <div class="pain rv"><span class="num">03</span><div class="q">"נכנסים לדירה בעוד שבועיים"</div><p>מפתחות ביד, משאית הובלה מוזמנת, ואין מקום לצבעי שנעלם באמצע או מאחר.</p></div>
+      <div class="pain rv"><span class="num">04</span><div class="q">"מפחד שהמחיר יקפוץ באמצע"</div><p>הצעה בטלפון, ואז "גילינו עוד משהו" וחשבון שגדל ביום האחרון.</p></div>
+      <div class="pain rv"><span class="num">05</span><div class="q">"אין לי כוח ללכלוך בכל הבית"</div><p>אבק על הספה, טיפות צבע על הרצפה, וימים של ניקיון אחרי שהצבעי הלך.</p></div>
+      <div class="pain rv"><span class="num">06</span><div class="q">"הבית פשוט נראה עייף"</div><p>סדקים, סימני ידיים וקירות אפורים. לא צריך שיפוץ, צריך שהבית ירגיש שוב חדש.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==== ROOT CAUSE ==== -->
+<section class="root" id="why">
+  <div class="wrap">
+    <div class="section-head rv" style="margin-bottom:0">
+      <span class="eyebrow">למה זה חוזר?</span>
+      <h2>צבע מעל עובש הוא פלסטר.<br>אנחנו מטפלים במה שמתחת.</h2>
+      <p class="lead">עובש, קילוף וכתמי רטיבות הם סימפטום. אם לא מטפלים בתשתית, שכבת צבע חדשה מחזיקה כמה חודשים ונכשלת שוב, ואתם משלמים פעמיים.</p>
+    </div>
+    <div class="root-grid">
+      <div class="col bad rv">
+        <h3>צביעה "מהירה" רגילה</h3>
+        <ul>
+          <li><svg><use href="#i-x"/></svg>צובעים ישר מעל הכתמים והקילופים</li>
+          <li><svg><use href="#i-x"/></svg>לא מסירים את העובש מהשורש</li>
+          <li><svg><use href="#i-x"/></svg>בלי פריימר מתאים לחדרים רטובים</li>
+          <li><svg><use href="#i-x"/></svg>מחיר "בערך" שמשתנה בסוף</li>
+          <li><svg><use href="#i-x"/></svg>אחרי חורף אחד, הבעיה חוזרת</li>
+        </ul>
+      </div>
+      <div class="col good rv">
+        <h3>השיטה של א.א <span class="pill">מאז 2010</span></h3>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>אבחון: מבינים מאיפה הרטיבות או הקילוף מגיעים</li>
+          <li><svg><use href="#i-check"/></svg>הסרת עובש וגירוד שכבות פגומות עד לקיר בריא</li>
+          <li><svg><use href="#i-check"/></svg>תיקוני טיח ושפכטל, ופריימר נגד עובש</li>
+          <li><svg><use href="#i-check"/></svg>צבעים איכותיים של נירלט וטמבור, מותאמים לחדר</li>
+          <li><svg><use href="#i-check"/></svg>אחריות מלאה: משהו לא מושלם? חוזרים ומתקנים בלי ויכוחים</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==== PROMISES ==== -->
+<section>
+  <div class="wrap">
+    <div class="section-head rv">
+      <span class="eyebrow">ההתחייבות שלנו</span>
+      <h2>כל מה שהפחיד אתכם מבעלי מקצוע,<br>סגרנו מראש.</h2>
+    </div>
+    <div class="promise-grid">
+      <div class="promise hero-p rv">
+        <div class="p-icon"><svg><use href="#i-wallet"/></svg></div>
+        <div><h3>לא משלמים מראש. אף שקל.</h3><p>התשלום רק אחרי שהעבודה הסתיימה, עשינו איתכם סיור סיום ואישרתם שהכול כמו שרציתם.</p></div>
+        <a class="btn btn-gold" href="#quote">לקבלת הצעת מחיר</a>
+      </div>
+      <div class="promise rv"><div class="p-icon"><svg><use href="#i-file"/></svg></div><h3>מחיר סגור מראש</h3><p>הצעה מפורטת בכתב, סעיף אחרי סעיף. בלי "גילינו עוד משהו" ובלי עלויות נסתרות.</p></div>
+      <div class="promise rv"><div class="p-icon"><svg><use href="#i-sparkle"/></svg></div><h3>נקי כשאנחנו עוזבים</h3><p>מכסים רהיטים ורצפות, עובדים מסודר ומשאירים את הבית נקי. אתם לא מנקים אחרינו.</p></div>
+      <div class="promise rv"><div class="p-icon"><svg><use href="#i-clock"/></svg></div><h3>לוח זמנים שעומדים בו</h3><p>רוב העבודות נגמרות תוך 1 עד 3 ימים. קובעים מועד מראש, ומגיעים בזמן.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==== SERVICES ==== -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head rv">
+      <span class="eyebrow">מה אנחנו עושים</span>
+      <h2>מתיקון קיר אחד ועד צביעת בית שלם</h2>
+    </div>
+    <div class="svc-grid">
+      <div class="svc rv"><span class="badge">הכי מבוקש</span><h3>טיפול בעובש ורטיבות</h3><p>הסרת עובש מהשורש, ייבוש וטיפול בתשתית, פריימר נגד עובש וצביעה מחדש. לחדרי רחצה, תקרות וחדרי ילדים.</p><a href="#quote" data-svc="עובש ורטיבות" class="js-pick">יש לי עובש בבית <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
+      <div class="svc rv"><h3>שיקום קירות וסדקים</h3><p>תיקוני טיח, שפכטל, מילוי חורים וסדקים וגירוד קילופים, עד לקיר חלק ומוכן לצבע.</p><a href="#quote" data-svc="קילופים וסדקים" class="js-pick">יש לי קילופים או סדקים <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
+      <div class="svc rv"><h3>צביעת דירות ובתים</h3><p>צביעה מלאה של קירות ותקרות בבית מאוכלס או ריק, עם כיסוי מלא ושמירה על הרהיטים.</p><a href="#quote" data-svc="צביעת דירה או בית" class="js-pick">רוצה לצבוע את הבית <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
+      <div class="svc rv"><span class="badge">דדליין? אין בעיה</span><h3>לפני כניסה לדירה</h3><p>נכנסים לדירה חדשה או שכורה? מתאמים מראש ומסיימים לפני שהמשאית מגיעה.</p><a href="#quote" data-svc="לפני כניסה לדירה" class="js-pick">אני לפני מעבר <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
+      <div class="svc rv"><h3>לפני מכירה או השכרה</h3><p>שיפוץ קל וצביעה שמעלים את ערך הנכס ומקצרים את הזמן עד שהוא נמכר או מושכר.</p><a href="#quote" data-svc="לפני מכירה או השכרה" class="js-pick">יש לי נכס להשכרה או מכירה <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
+      <div class="svc rv"><h3>תקרות, חדרי מדרגות ומעקות</h3><p>עבודה בגובה עם ציוד בטיחות מתאים. מתאים גם לבתים משותפים ולוועדי בית.</p><a href="#quote" data-svc="תקרות / חדר מדרגות" class="js-pick">צריך עבודה בגובה <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==== PROCESS ==== -->
+<section id="process">
+  <div class="wrap">
+    <div class="section-head rv">
+      <span class="eyebrow">איך זה עובד</span>
+      <h2>4 צעדים, אפס כאב ראש</h2>
+      <p class="lead">מהודעת וואטסאפ אחת ועד בית שנראה חדש.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><h3>שולחים תמונה</h3><p>צלמו את הקיר או החדר ושלחו בוואטסאפ. חוזרים אליכם עם הערכה ראשונית.</p></div>
+      <div class="step rv"><h3>ביקור והצעה</h3><p>מגיעים לבדוק את הבעיה מקרוב ונותנים הצעת מחיר מפורטת בכתב. בחינם וללא התחייבות.</p></div>
+      <div class="step rv"><h3>עבודה נקייה</h3><p>מכסים, מתקנים, מטפלים וצובעים במועד שקבענו, בזמן שאתם ממשיכים לגור בבית.</p></div>
+      <div class="step rv"><h3>מאשרים ומשלמים</h3><p>סיור סיום משותף. רק כשאתם מרוצים מכל פינה, משלמים.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==== PROOF ==== -->
+<section class="proof">
+  <div class="wrap">
+    <div class="proof-grid">
+      <div class="rv">
+        <span class="eyebrow">למה לבחור בנו</span>
+        <h2>עסק מקומי שעובד כאן כבר יותר מעשור</h2>
+        <p class="lead">אנחנו לא חברה ארצית שמגיעה לפעם אחת. אנחנו גרים ועובדים באזור, והשם שלנו עובר בין שכנים.</p>
+        <div class="stats">
+          <div class="stat"><b>2010</b><span>שנת ההקמה</span></div>
+          <div class="stat"><b>1–3</b><span>ימי עבודה ברוב הפרויקטים</span></div>
+          <div class="stat"><b>0 ₪</b><span>מקדמה. משלמים בסוף</span></div>
+          <div class="stat"><b>100%</b><span>אחריות על העבודה</span></div>
+        </div>
+      </div>
+      <div class="rv">
+        <div class="ba" id="ba2" style="--pos:35%;aspect-ratio:16/11" role="slider" aria-label="השוואת לפני ואחרי" aria-valuemin="0" aria-valuemax="100" aria-valuenow="35" tabindex="0">
+          <svg class="layer" viewBox="0 0 400 275" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="400" height="275" fill="#cfd3d6"/>
+            <rect width="400" height="275" fill="#cfd3d6" filter="url(#grime)"/>
+            <rect x="0" y="0" width="400" height="150" filter="url(#mold)" opacity=".9"/>
+            <g fill="#bfc4c7" stroke="#9aa1a6" stroke-width="1.5">
+              <path d="M60 170c14-12 40-6 42 12 2 14-14 22-30 18-14-4-22-18-12-30z"/>
+              <path d="M260 190c20-10 48 0 50 18 1 14-16 22-34 18-16-3-26-24-16-36z"/>
+            </g>
+            <g stroke="#a3b0b8" stroke-width="2">
+              <path d="M0 230h400M0 252h400"/><path d="M50 230v45M110 230v45M170 230v45M230 230v45M290 230v45M350 230v45"/>
+            </g>
+          </svg>
+          <div class="after-wrap">
+            <svg class="layer" viewBox="0 0 400 275" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="400" height="275" fill="#f4f1ea"/>
+              <rect width="400" height="275" fill="url(#glow)"/>
+              <g stroke="#e0dacd" stroke-width="2"><path d="M0 230h400M0 252h400"/><path d="M50 230v45M110 230v45M170 230v45M230 230v45M290 230v45M350 230v45"/></g>
+              <rect x="150" y="60" width="100" height="120" rx="50" fill="#e7e1d4" stroke="#d3c7ae" stroke-width="3"/>
+              <rect x="180" y="190" width="40" height="8" rx="4" fill="#c9b89a"/>
+            </svg>
+          </div>
+          <span class="tag l">לפני</span><span class="tag r">אחרי</span>
+          <div class="handle"><div class="knob"><svg width="24" height="24"><use href="#i-swap"/></svg></div></div>
+        </div>
+        <p class="ba-note" style="color:#fff">המחשה של חדר רחצה · גררו כדי להשוות</p>
+      </div>
+    </div>
+    <!-- המלצות: מוצגות רק כשיש המלצות אמיתיות ב-CONFIG.reviews -->
+    <div class="reviews" id="reviews" hidden></div>
+  </div>
+</section>
+
+<!-- ==== AREA ==== -->
+<section id="area">
+  <div class="wrap">
+    <div class="area-box rv">
+      <div>
+        <span class="eyebrow">אזור שירות</span>
+        <h2>קרובים אליכם, ולכן זמינים</h2>
+        <p class="lead">אנחנו מתמקדים ביישובים שלנו כדי להגיע מהר, לעמוד בזמנים ולחזור כשצריך.</p>
+        <div class="towns">
+          <span class="town main">פרדס חנה</span><span class="town main">כרכור</span><span class="town main">בנימינה</span>
+          <span class="town">חדרה</span><span class="town">זכרון יעקב</span>
+        </div>
+        <p style="margin-top:18px;color:var(--muted);font-size:15px">גרים ביישוב סמוך? שלחו הודעה ונבדוק.</p>
+      </div>
+      <svg class="map-svg" viewBox="0 0 400 320" aria-hidden="true">
+        <rect width="400" height="320" rx="22" fill="#F5F3EF"/>
+        <path d="M0 0h70c-10 60 14 120 0 180-10 50 8 100 0 140H0z" fill="#d6e2ea"/>
+        <text x="30" y="160" font-size="13" fill="#8aa1b1" font-family="Heebo" transform="rotate(-90 30 160)">הים התיכון</text>
+        <circle cx="230" cy="160" r="120" fill="#E9B65A" opacity=".12"/>
+        <circle cx="230" cy="160" r="70" fill="#E9B65A" opacity=".18"/>
+        <g font-family="Heebo" font-weight="700" font-size="14" fill="#172C42">
+          <circle cx="160" cy="70" r="6" fill="#21405F"/><text x="150" y="74" text-anchor="end">זכרון יעקב</text>
+          <circle cx="205" cy="120" r="9" fill="#172C42"/><text x="192" y="125" text-anchor="end">בנימינה</text>
+          <circle cx="240" cy="160" r="11" fill="#E9B65A" stroke="#172C42" stroke-width="3"/><text x="258" y="165" text-anchor="start">פרדס חנה</text>
+          <circle cx="262" cy="195" r="9" fill="#172C42"/><text x="278" y="200">כרכור</text>
+          <circle cx="200" cy="250" r="6" fill="#21405F"/><text x="188" y="255" text-anchor="end">חדרה</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ==== FAQ ==== -->
+<section id="faq" style="padding-top:0">
+  <div class="wrap faq-wrap">
+    <div class="rv">
+      <span class="eyebrow">שאלות נפוצות</span>
+      <h2>מה שכולם שואלים לפני שמתחילים</h2>
+      <p class="lead">לא מצאתם תשובה? שלחו הודעה, ונענה בדרך כלל עוד באותו יום.</p>
+    </div>
+    <div class="rv">
+      <details open><summary>כמה זה עולה?</summary><p>זה תלוי בגודל השטח, במצב הקירות ובכמות התיקונים. לכן אנחנו מבקשים תמונה ומגיעים לבדוק. תקבלו הצעת מחיר מפורטת בכתב, והמחיר הזה הוא המחיר. הבדיקה והצעת המחיר בחינם וללא התחייבות.</p></details>
+      <details><summary>מתי משלמים?</summary><p>רק אחרי שהעבודה הסתיימה ואישרתם אותה בסיור סיום. אין מקדמה.</p></details>
+      <details><summary>כמה זמן לוקחת העבודה?</summary><p>רוב העבודות נגמרות תוך יום עד שלושה ימים. בהצעת המחיר תקבלו לוח זמנים מדויק לעבודה שלכם.</p></details>
+      <details><summary>אפשר להישאר בבית בזמן העבודה?</summary><p>כן. רוב הלקוחות שלנו נשארים בבית. אנחנו עובדים חדר אחרי חדר, מכסים רהיטים ורצפות ומשאירים כל חדר מסודר.</p></details>
+      <details><summary>העובש לא יחזור אחרי חודשיים?</summary><p>לכן אנחנו לא צובעים מעל. קודם מבינים מאיפה מגיעה הרטיבות, מסירים את העובש מהשורש, מטפלים בתשתית ורק אז צובעים עם פריימר מתאים. אם יש מקור רטיבות שדורש איש מקצוע אחר, למשל אינסטלטור, נגיד לכם את זה מראש.</p></details>
+      <details><summary>ומה אם משהו לא מושלם בסוף?</summary><p>כל עבודה מגיעה עם אחריות מלאה. אם משהו לא בסדר, חוזרים ומתקנים, בלי ויכוחים ובלי תוספת תשלום.</p></details>
+      <details><summary>באילו צבעים אתם עובדים?</summary><p>בצבעים איכותיים של נירלט וטמבור, ובוחרים יחד אתכם את הגוון ואת סוג הצבע המתאים לכל חדר, למשל צבע עמיד לרטיבות לחדרי רחצה.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ==== FINAL CTA ==== -->
+<section class="final" id="quote">
+  <div class="wrap final-grid">
+    <div class="rv">
+      <span class="eyebrow">הצעת מחיר תוך יום</span>
+      <h2>בואו ניתן לבית שלכם מראה חדש</h2>
+      <p class="lead">מלאו שלושה פרטים, ההודעה תיפתח בוואטסאפ, ושם תוכלו לצרף תמונות של הקיר או החדר.</p>
+      <ul class="checks">
+        <li><svg><use href="#i-check"/></svg>הצעת מחיר בחינם וללא התחייבות</li>
+        <li><svg><use href="#i-check"/></svg>מחיר סגור בכתב, בלי הפתעות</li>
+        <li><svg><use href="#i-check"/></svg>תשלום רק אחרי שאישרתם</li>
+        <li><svg><use href="#i-check"/></svg>אחריות מלאה על כל עבודה</li>
+      </ul>
+    </div>
+    <form class="quote rv" id="quoteForm" novalidate>
+      <h3>קבלו הצעת מחיר</h3>
+      <p class="hint">לוקח 20 שניות. אנחנו חוזרים אליכם בוואטסאפ.</p>
+      <div class="field"><label for="fName">שם</label><input id="fName" name="name" autocomplete="given-name" placeholder="איך לפנות אליכם?" required></div>
+      <div class="field"><label for="fTown">יישוב</label>
+        <select id="fTown" name="town" required>
+          <option value="">בחרו יישוב</option>
+          <option>פרדס חנה</option><option>כרכור</option><option>בנימינה</option><option>חדרה</option><option>זכרון יעקב</option><option>אחר</option>
+        </select></div>
+      <div class="field"><label>מה צריך?</label>
+        <div class="chips" id="svcChips">
+          <label><input type="radio" name="svc" value="עובש ורטיבות"><span>עובש / רטיבות</span></label>
+          <label><input type="radio" name="svc" value="קילופים וסדקים"><span>קילופים / סדקים</span></label>
+          <label><input type="radio" name="svc" value="צביעת דירה או בית"><span>צביעת בית</span></label>
+          <label><input type="radio" name="svc" value="לפני כניסה לדירה"><span>לפני מעבר</span></label>
+          <label><input type="radio" name="svc" value="לפני מכירה או השכרה"><span>לפני מכירה / השכרה</span></label>
+          <label><input type="radio" name="svc" value="תקרות / חדר מדרגות"><span>אחר</span></label>
+        </div></div>
+      <button class="btn btn-gold" type="submit"><svg><use href="#i-wa"/></svg>שלחו לי הצעת מחיר בוואטסאפ</button>
+      <p class="form-foot">בלי ספאם. הפרטים משמשים רק כדי לחזור אליכם.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a href="#" class="logo"><span class="logo-mark">א.א</span><span><b>א.א עבודות צבע</b><small>נותנים לבית מראה חדש</small></span></a>
+    <div>צביעה, תיקון קירות וטיפול בעובש · פרדס חנה, כרכור, בנימינה, חדרה וזכרון יעקב</div>
+    <div>© <span id="yr"></span> א.א עבודות צבע</div>
+  </div>
+</footer>
+
+<a class="wa-float js-wa" href="#" aria-label="שלחו הודעה בוואטסאפ" data-src="float"><svg><use href="#i-wa"/></svg></a>
+<div class="mbar" id="mbar">
+  <a class="btn btn-gold" href="#quote"><svg><use href="#i-wa"/></svg>הצעת מחיר</a>
+  <a class="btn btn-navy js-call" href="#" hidden style="border:1px solid rgba(255,255,255,.25)"><svg><use href="#i-phone"/></svg>חייגו</a>
+</div>
+
+<script>
+/* ===================== הגדרות העסק – לעדכן כאן ===================== */
+const CONFIG = {
+  // מספר וואטסאפ בפורמט בינלאומי בלי + ובלי מקפים, לדוגמה "972501234567".
+  // כשהמספר ריק, הכפתורים עוברים לקישור הקיים (wa.link) בלי הודעה מוכנה.
+  whatsappNumber: "",
+  whatsappFallback: "https://wa.link/jnnkem",
+  // מספר טלפון לחיוג, לדוגמה "050-1234567". כשהוא ריק, כפתורי החיוג מוסתרים.
+  phone: "",
+  // מזהה Meta Pixel (מספר). כשהוא ריק, הפיקסל לא נטען.
+  metaPixelId: "",
+  // מזהה Google Ads / GA4, לדוגמה "AW-123456789" או "G-XXXX". כשהוא ריק, לא נטען.
+  googleTagId: "",
+  // המלצות אמיתיות בלבד (מגוגל / וואטסאפ). כשהרשימה ריקה, האזור מוסתר.
+  // דוגמה: { text: "...", name: "דנה", town: "כרכור" }
+  reviews: []
+};
+/* =================================================================== */
+
+(function(){
+  const $ = (s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
+  $('#yr').textContent = new Date().getFullYear();
+
+  /* tracking */
+  function track(name, params){
+    try{ if(window.fbq) fbq('track', name, params||{}); }catch(e){}
+    try{ if(window.gtag) gtag('event', name==='Lead'?'generate_lead':name, params||{}); }catch(e){}
+  }
+  if(CONFIG.metaPixelId){
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', CONFIG.metaPixelId); fbq('track','PageView');
+  }
+  if(CONFIG.googleTagId){
+    const s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id='+CONFIG.googleTagId; document.head.appendChild(s);
+    window.dataLayer=window.dataLayer||[]; window.gtag=function(){dataLayer.push(arguments)}; gtag('js',new Date()); gtag('config',CONFIG.googleTagId);
+  }
+
+  /* whatsapp + phone */
+  function waUrl(text){
+    if(CONFIG.whatsappNumber) return 'https://wa.me/'+CONFIG.whatsappNumber+'?text='+encodeURIComponent(text);
+    return CONFIG.whatsappFallback;
+  }
+  const defaultMsg = 'היי, הגעתי מהאתר ואשמח לקבל הצעת מחיר לעבודת צבע.';
+  $$('.js-wa').forEach(a=>{
+    if(a.getAttribute('href')==='#quote') return;
+    a.href = waUrl(defaultMsg); a.target='_blank'; a.rel='noopener';
+    a.addEventListener('click',()=>track('Contact',{method:'whatsapp',src:a.dataset.src||''}));
+  });
+  if(CONFIG.phone){
+    $$('.js-call').forEach(a=>{ a.hidden=false; a.href='tel:'+CONFIG.phone.replace(/[^\d+]/g,''); a.addEventListener('click',()=>track('Contact',{method:'phone'})); });
+  }
+
+  /* service links preselect form */
+  $$('.js-pick').forEach(a=>a.addEventListener('click',()=>{
+    const r = $$('#svcChips input').find(i=>i.value===a.dataset.svc); if(r) r.checked=true;
+  }));
+
+  /* form -> whatsapp */
+  $('#quoteForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const f=e.target, name=f.name.value.trim(), town=f.town.value, svc=(f.querySelector('input[name=svc]:checked')||{}).value||'';
+    let ok=true;
+    [[f.name,name],[f.town,town]].forEach(([el,v])=>{ el.style.borderColor = v? '' : '#d9534f'; if(!v) ok=false; });
+    if(!ok){ (name?f.town:f.name).focus(); return; }
+    const msg = `היי, הגעתי מהאתר של א.א עבודות צבע 👋\nשם: ${name}\nיישוב: ${town}${svc?`\nמה צריך: ${svc}`:''}\nאצרף עכשיו תמונות של הקיר / החדר.`;
+    track('Lead',{service:svc,town:town});
+    window.open(waUrl(msg),'_blank','noopener');
+  });
+
+  /* reviews (real only) */
+  if(CONFIG.reviews.length){
+    const box=$('#reviews'); box.hidden=false;
+    box.innerHTML = CONFIG.reviews.map(r=>`<div class="review rv in"><div class="stars">★★★★★</div><p>${r.text}</p><cite>${r.name} <small>· ${r.town||''}</small></cite></div>`).join('');
+  }
+
+  /* header + mobile bar */
+  const header=$('header'), mbar=$('#mbar');
+  const onScroll=()=>{ const y=scrollY; header.classList.toggle('scrolled',y>40); mbar.classList.toggle('show', y>500 && (innerHeight+y) < document.body.scrollHeight-400); };
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  /* reveal */
+  const io=new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target);} }),{threshold:.12});
+  $$('.rv').forEach((el,i)=>{ el.style.transitionDelay = (i%3)*80+'ms'; io.observe(el); });
+
+  /* before/after sliders */
+  $$('.ba').forEach(ba=>{
+    let drag=false;
+    const set=x=>{ const r=ba.getBoundingClientRect(); let p=((x-r.left)/r.width)*100; p=Math.max(3,Math.min(97,p)); ba.style.setProperty('--pos',p+'%'); ba.setAttribute('aria-valuenow',Math.round(p)); };
+    ba.addEventListener('pointerdown',e=>{drag=true; ba.setPointerCapture(e.pointerId); set(e.clientX);});
+    ba.addEventListener('pointermove',e=>{ if(drag) set(e.clientX); });
+    ba.addEventListener('pointerup',()=>drag=false); ba.addEventListener('pointercancel',()=>drag=false);
+    ba.addEventListener('keydown',e=>{ const cur=parseFloat(getComputedStyle(ba).getPropertyValue('--pos'))||50; if(e.key==='ArrowLeft'){ba.style.setProperty('--pos',Math.max(3,cur-5)+'%');e.preventDefault();} if(e.key==='ArrowRight'){ba.style.setProperty('--pos',Math.min(97,cur+5)+'%');e.preventDefault();} });
+  });
+  /* gentle intro sweep on hero slider */
+  const hb=$('#ba'); if(hb && !matchMedia('(prefers-reduced-motion:reduce)').matches){
+    let t0=null; const sweep=ts=>{ if(!t0)t0=ts; const k=(ts-t0)/1800; if(k>1) return; const p=50+Math.sin(k*Math.PI*2)*22; hb.style.setProperty('--pos',p+'%'); requestAnimationFrame(sweep); };
+    setTimeout(()=>requestAnimationFrame(sweep),900);
+  }
+})();
+</script>
+</body>
+</html>
